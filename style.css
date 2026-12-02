@@ -16,6 +16,10 @@ body {
 #clock {
    font-size: 12vmax;
    color: black;
+    background-color: rgba(245, 235, 220, 0.75);
+    padding: 20px 50px;
+    border-radius: 20px;
+    backdrop-filter: blur(0.5px);
 }
 
 /* Matin (6h - 12h) */
@@ -25,7 +29,8 @@ body {
 
 /* Après-midi (12h - 18h) */
 .afternoon {
-   background-color: pink;
+   background-image: url(https://www.morphico.com/images/MP2713235349-empty.jpg);
+   background-size: cover;
 }
 
 /* Soir (18h - 21h) */
